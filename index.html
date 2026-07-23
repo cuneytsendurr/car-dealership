@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İnci Otomotiv - Güvenli Araç Ticareti</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/gallery.css">
+<link rel="stylesheet" href="css/services.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/loader.css">
+<link rel="stylesheet" href="css/responsive.css">    <!-- Google Fontları: Montserrat ve Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+</head>
+<body>
+<!-- ==========================
+        LOADING SCREEN
+========================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <img src="icons/logo.png" alt="İnci Otomotiv" class="loader-logo">
+
+        <div class="loader-bar">
+
+            <div class="loader-progress"></div>
+
+        </div>
+
+    </div>
+
+</div>
+  <header>
+    <div class="container">
+    <a href="index.html" class="logo-text">
+        <span class="red-text">İNCİ</span> OTOMOTİV
+    </a>        
+        <!-- Hamburger Menü İkonu -->
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="ri-menu-line"></i>
+        </div>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#galeri">Araçlarımız</a>
+            <a href="#islerimiz">Hizmetler</a>
+            <a href="#iletisim">İletişim</a>
+           
+        </nav>
+    </div>
+</header>
+
+    <!-- Kahraman (Hero) Bölümü -->
+<section id="hero">
+
+    <!-- Arka Plan Videosu -->
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/hero2.mp4" type="video/mp4">
+    </video>
+
+    <!-- Karartma Katmanı -->
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+        <div class="hero-content">
+
+            <img src="icons/logo.png"
+                 alt="İnci Otomotiv"
+                 class="hero-logo">
+
+            <p>
+                İnci Otomotiv olarak, kaliteli ve şeffaf araç ticaretinde
+                tecrübemizle yanınızdayız.
+            </p>
+
+        </div>
+    </div>
+
+</section>
+    <!-- Hakkımızda Bölümü -->
+    <section id="hakkimizda" class="section">
+        <div class="container">
+            <h2>Hakkımızda</h2>
+            <div class="hakkimizda-grid">
+                <div class="text">
+                    <p>İnci Otomotiv, Tarsus, Mersin'de köklü bir geçmişe sahip, güvenli araç alım-satımının adresidir. Misyonumuz, müşterilerimize şeffaf, dürüst ve kaliteli bir hizmet sunmaktır.</p>
+                    <p>Her bir araç, satış öncesi detaylı bir ekspertiz sürecinden geçerek, en yüksek standartlarda size sunulur. Biz sadece araç satmıyoruz, güven inşa ediyoruz.</p>
+                </div>
+                <div class="image-placeholder">
+                    <!-- Gelecekte firma fotoğrafı gelecek -->
+                    <div class="photo-box">Firma Fotoğrafı [Placeholder]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- slidder Bölümü -->
+<section id="galeri" class="section">
+
+    <div class="container">
+
+        <h2>Öne Çıkan Araçlarımız</h2>
+
+        <div class="swiper">
+
+            <div class="swiper-wrapper">
+
+                <!-- Kart 1 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/bmww.jpg" alt="BMW">
+
+                        <div class="car-info">
+
+                            <h3>BMW 320i</h3>
+
+                            <p>2021 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">950.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Kart 2 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/audi.jpg" alt="Audi">
+
+                        <div class="car-info">
+
+                            <h3>Audi A4</h3>
+
+                            <p>2022 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">1.250.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Kart 3 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/mercedes.jpg" alt="Mercedes">
+
+                        <div class="car-info">
+
+                            <h3>Mercedes C200</h3>
+
+                            <p>2023 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">1.800.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                    <!-- Kart 4 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/volkswagen.jpg" alt="Volkswagen">
+
+                        <div class="car-info">
+
+                            <h3>Volkswagen Passat</h3>
+
+                            <p>2020 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">1.050.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Kart 5 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/toyota.jpg" alt="Toyota">
+
+                        <div class="car-info">
+
+                            <h3>Toyota Corolla</h3>
+
+                            <p>2022 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">980.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Kart 6 -->
+                <div class="swiper-slide">
+
+                    <div class="car-card">
+
+                        <img src="images/honda.jpg" alt="Honda">
+
+                        <div class="car-info">
+
+                            <h3>Honda Civic</h3>
+
+                            <p>2021 Model</p>
+
+                            <p>Otomatik</p>
+
+                            <span class="price">1.120.000 ₺</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Oklar -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <!-- Noktalar -->
+            <div class="swiper-pagination"></div>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- İşlerimiz/Hizmetlerimiz Bölümü -->
+    <section id="islerimiz" class="section dark-section">
+        <div class="container">
+            <h2>Hizmetlerimiz</h2>
+            <div class="work-grid">
+                <div class="work-item">
+                    <div class="icon">
+                        <i class="ri-car-line"></i>
+                    </div>
+                    <h3>Araç Satışı</h3>
+                    <p>Titizlikle seçilmiş, ekspertiz onaylı, geniş portföyümüzden size uygun aracı bulun.</p>
+                </div>
+                <div class="work-item">
+                    <div class="icon">
+                        <i class="ri-shake-hands-line"></i>
+                    </div>
+                    <h3>Araç Alımı</h3>
+                    <p>Mevcut aracınızı piyasa değerinde, hızlı ve güvenli bir şekilde nakite çevirin.</p>
+                </div>
+                <div class="work-item">
+                    <div class="icon">
+                        <i class="ri-briefcase-line"></i></div>
+                    <h3>Danışmanlık</h3>
+                    <p>İhtiyaçlarınıza en uygun aracı seçmeniz için finans ve teknik danışmanlık hizmeti sunuyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="section dark-section">
+    <div class="container">
+
+        <h2>İletişim</h2>
+
+        <div class="iletisim-grid">
+
+            <div class="info-item">
+                <h3>İnan Gönültaş</h3>
+
+                <p>
+                    <i class="ri-phone-fill"></i>
+                    <strong>Telefon:</strong> 0 (5XX) XXX XX XX
+                </p>
+
+                <p>
+                    <i class="ri-instagram-line"></i>
+                    <strong>Instagram:</strong> @inan_gonultas
+                </p>
+            </div>
+
+            <div class="info-item">
+                <h3>Özgür XXXXX</h3>
+
+                <p>
+                    <i class="ri-phone-fill"></i>
+                    <strong>Telefon:</strong> 0 (5XX) XXX XX XX
+                </p>
+
+                <p>
+                    <i class="ri-instagram-line"></i>
+                    <strong>Instagram:</strong> @ozgurxxxxx
+                </p>
+            </div>
+
+        </div>
+
+        <div class="adres">
+
+            <p>
+                <i class="ri-map-pin-2-fill"></i>
+                <strong>Adres:</strong>
+                Tarsus Otogarı Karşısı, Yeni Mahalle, No:12,
+                Tarsus / Mersin
+            </p>
+
+            <p>
+                <i class="ri-phone-fill"></i>
+                <strong>Telefon:</strong>
+                (0324) 621 XX XX
+            </p>
+
+            <p>
+                <i class="ri-mail-fill"></i>
+                <strong>E-posta:</strong>
+                info@inciotomotiv.com
+            </p>
+
+            <p>
+                <i class="ri-time-fill"></i>
+                <strong>Çalışma Saatleri:</strong>
+                Pazartesi - Cumartesi | 09:00 - 19:00
+            </p>
+
+        </div>
+
+        <!-- Google Maps -->
+        <h3 class="map-title">Bizi Haritada Bulun</h3>
+
+<div class="map-container">
+
+    <iframe
+        src="https://www.google.com/maps?q=Tarsus+Cumhuriyet+Meydanı&output=embed"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<div class="map-button">
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Tarsus+Cumhuriyet+Meydanı"
+       target="_blank">
+
+        <i class="ri-navigation-fill"></i>
+
+        Yol Tarifi Al
+
+    </a>
+
+</div>
+</section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 İnci Otomotiv. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- JavaScript -->
+<script>
+
+    // ==========================
+    // Hamburger Menü
+    // ==========================
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+
+    mobileMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+
+
+    // ==========================
+    // Swiper Slider
+    // ==========================
+    const swiper = new Swiper('.swiper', {
+
+        loop: true,
+
+        speed: 700,
+
+        grabCursor: true,
+
+        spaceBetween: 30,
+
+        slidesPerView: 3,
+
+        autoplay: {
+            delay: 3500,
+            disableOnInteraction: false,
+        },
+
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+
+        breakpoints: {
+            0: {
+                slidesPerView: 1
+            },
+            768: {
+                slidesPerView: 2
+            },
+            1024: {
+                slidesPerView: 3
+            }
+        }
+
+    });
+
+
+    // ==========================
+    // Loading Screen
+    // ==========================
+    window.addEventListener("load", function () {
+
+        const loader = document.getElementById("loader");
+
+        setTimeout(function () {
+
+            loader.classList.add("hide");
+
+        }, 1800);
+
+    });
+
+</script>
+
+</body>
+</html>

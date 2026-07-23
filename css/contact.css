@@ -1,0 +1,141 @@
+/* İletişim Kartları */
+.iletisim-grid{
+    display:flex;
+    gap:2rem;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.info-item{
+    background:#222;
+    padding:2rem;
+    border-radius:8px;
+    text-align:center;
+    flex:1;
+    max-width:320px;
+
+    border:1px solid transparent;
+
+    transition:all .35s ease;
+}
+
+.info-item:hover{
+    transform:translateY(-8px);
+    border-color:var(--accent-color);
+    box-shadow:0 10px 25px rgba(255,0,0,.20);
+}
+
+.info-item h3{
+    color:var(--accent-color);
+    margin-bottom:1rem;
+}
+
+.info-item p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+/* Ortak Adres */
+.adres{
+    text-align:center;
+    margin-top:40px;
+    padding-top:30px;
+    border-top:1px solid #444;
+}
+
+.adres p{
+    margin:8px 0;
+    line-height:1.6;
+}
+
+.adres strong{
+    color:var(--accent-color);
+}
+/* Google Maps */
+
+.map-title{
+    text-align:center;
+    color:var(--accent-color);
+    margin-top:60px;
+    margin-bottom:25px;
+    font-size:1.8rem;
+}
+
+.map-container{
+    margin-top:20px;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.35s ease;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+.map-container:hover{
+    transform:translateY(-5px);
+    border-color:var(--accent-color);
+    box-shadow:0 20px 45px rgba(193,18,31,.20);
+}
+
+.map-container iframe{
+    width:100%;
+    height:450px;
+    border:none;
+    display:block;
+}
+
+/* İletişim ikonları */
+
+.info-item i,
+.adres i{
+    color:var(--accent-color);
+    margin-right:8px;
+}
+/*=============================
+      YOL TARİFİ BUTONU
+=============================*/
+
+.map-button{
+
+    text-align:center;
+
+    margin-top:25px;
+}
+
+.map-button a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px 35px;
+
+    background:var(--accent-color);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.35s ease;
+
+    box-shadow:0 10px 30px rgba(193,18,31,.30);
+}
+
+.map-button a:hover{
+
+    transform:translateY(-4px);
+
+    background:#d90429;
+
+    box-shadow:0 18px 40px rgba(193,18,31,.45);
+}
+
+.map-button i{
+
+    font-size:20px;
+}

@@ -1,0 +1,33 @@
+.work-grid{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.work-item{
+    flex:1;
+    max-width:350px;
+    background:#222;
+    border-radius:8px;
+    text-align:center;
+    padding:2rem;
+
+    border:1px solid transparent;
+
+    transition:all .35s ease;
+}
+
+.work-item:hover{
+    transform:translateY(-8px);
+    border-color:var(--accent-color);
+    box-shadow:0 10px 25px rgba(255,0,0,.20);
+}
+
+.work-item .icon{
+    font-size:3rem;
+    margin-bottom:1rem;
+}
+
+.work-item .icon i{
+    color:var(--accent-color);
+}

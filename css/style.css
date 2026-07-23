@@ -1,0 +1,177 @@
+/* ==========================
+        TEMEL AYARLAR
+========================== */
+
+:root{
+
+    --primary-color:#050505;
+    --secondary-color:#111111;
+
+    --accent-color:#c1121f;
+
+    --text-color-light:#ffffff;
+    --text-color-dark:#bdbdbd;
+
+    --border-color:rgba(255,255,255,.08);
+
+    --gap:20px;
+
+    --transition:.35s ease;
+}
+
+/* ==========================
+        RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Open Sans',sans-serif;
+
+    color:var(--text-color-light);
+
+    line-height:1.7;
+
+    background:
+    radial-gradient(circle at top,
+    #1a1a1a 0%,
+    #0c0c0c 40%,
+    #050505 100%);
+
+    overflow-x:hidden;
+}
+
+/* ==========================
+        CONTAINER
+========================== */
+
+.container{
+
+    max-width:1280px;
+
+    margin:auto;
+
+    padding:0 var(--gap);
+}
+
+/* ==========================
+        BÖLÜMLER
+========================== */
+
+.section{
+
+    position:relative;
+
+    padding:110px 0;
+}
+
+/* Bölümler arasındaki ince ışık çizgisi */
+
+.section::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:180px;
+
+    height:1px;
+
+    background:
+    linear-gradient(to right,
+    transparent,
+    rgba(193,18,31,.7),
+    transparent);
+}
+
+/* ==========================
+        BAŞLIKLAR
+========================== */
+
+h1,
+h2,
+h3{
+
+    font-family:'Montserrat',sans-serif;
+
+    font-weight:700;
+}
+
+h2{
+
+    font-size:2.6rem;
+
+    text-align:center;
+
+    color:var(--text-color-light);
+
+    letter-spacing:1px;
+
+    margin-bottom:70px;
+
+    position:relative;
+}
+
+/* Altındaki kırmızı çizgi */
+
+h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:70px;
+
+    height:4px;
+
+    margin:15px auto 0;
+
+    border-radius:50px;
+
+    background:var(--accent-color);
+
+    box-shadow:0 0 15px rgba(193,18,31,.45);
+}
+
+/* ==========================
+        ARKA PLAN
+========================== */
+
+.dark-section{
+
+    background:
+    linear-gradient(
+        to bottom,
+        rgba(255,255,255,.01),
+        rgba(255,255,255,.02)
+    );
+}
+
+/* ==========================
+        YAZILAR
+========================== */
+
+p{
+
+    color:#d0d0d0;
+}
+
+.red-text{
+
+    color:var(--accent-color);
+}
