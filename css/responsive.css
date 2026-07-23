@@ -58,3 +58,38 @@
     }
 
 }
+/*=============================
+      WHATSAPP RESPONSIVE
+=============================*/
+
+@media(max-width:768px){
+
+    .whatsapp-btn{
+
+        right:15px;
+
+        bottom:20px;
+
+        padding:12px 15px;
+
+    }
+
+    .whatsapp-btn i{
+
+        font-size:28px;
+
+    }
+
+    .wp-text span{
+
+        font-size:14px;
+
+    }
+
+    .wp-text small{
+
+        font-size:11px;
+
+    }
+
+}
